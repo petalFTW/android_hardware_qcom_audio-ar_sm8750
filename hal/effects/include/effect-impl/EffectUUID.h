@@ -428,6 +428,13 @@ static const AudioUuid kQuasarEffectQtiUUID = {static_cast<int32_t>(0x71d0e2ee),
                                                             0xa809,
                                                             {0x09, 0xe7, 0x5e, 0xe5, 0x5e, 0xcd}};
 
+// petalOS: Dolby DAP-direct effect (type == impl UUID, see hardware/dolby/dapdirect).
+static const AudioUuid kDapDirectEffectUUID = {static_cast<int32_t>(0xda9d0b17),
+                                                            0xdade,
+                                                            0x4daf,
+                                                            0x9b3c,
+                                                            {0xd0, 0x1b, 0x9a, 0x0d, 0xa0, 0x00}};
+
 /**
  * @brief A map between effect name and effect type UUID.
  * All <name> attribution in effect/effectProxy of audio_effects.xml should be listed in this map.
@@ -459,6 +466,7 @@ static const std::map<const std::string /* effect type */, const AudioUuid&> kUu
         {"notification_helper", kNotificationVolumeListenerUUID},
         // {"audiosphere", kNotificationVolumeListenerUUID},
         {"quasar", kQuasarEffectQtiUUID},
+        {"dapdirect", kDapDirectEffectUUID},
 };
 
 } // namespace aidl::qti::effects
